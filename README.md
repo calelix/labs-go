@@ -12,32 +12,44 @@ Go 학습을 위한 개인 프로젝트입니다.
 ## 기술 스택
 
 - **언어 및 런타임**: Go 1.27.5
-
 - **실행 및 테스트 자동화**: Make
 
 ## 로컬 실행
 
 1. Go와 Make가 설치되어 있는지 확인합니다.
    ```sh
-    go version
-    make --version
+     go version
+     make --version
    ```
-2. 프로젝트 루트에서 예제를 실행합니다.
+2. 프로젝트 루트에서 예제 목록을 확인합니다.
    ```sh
-    make run
+     make list
    ```
-3. 터미널에서 실행 결과를 확인합니다.
+3. 전체 예제를 경로명 순으로 실행합니다.
+   ```sh
+     make run
+   ```
+4. 특정 예제만 실행하려면 `EX`에 예제명을 지정합니다.
+   ```sh
+     make run EX=01-hello
+   ```
+5. 터미널에서 `01-hello`의 실행 결과를 확인합니다.
    ```text
-    START
-    Hello World !
-    END
+     === src/01-basics/01-hello ===
+     START
+     Hello World !
+     END
    ```
 
 ## 테스트
 
 1. 프로젝트 루트에서 전체 테스트를 실행합니다.
    ```sh
-    make test
+     make test
    ```
-2. 터미널에서 테스트 결과를 확인합니다.
+2. 특정 예제만 테스트하려면 `EX`에 예제명을 지정합니다.
+   ```sh
+     make test EX=02-values
+   ```
+3. 터미널에서 테스트 결과를 확인합니다.
    - `Example` 테스트가 통과하면 `--- PASS: Example`이 표시됩니다.
