@@ -1,8 +1,13 @@
 # labs-go
 
-[Go by Example](https://gobyexample.com/)의 학습 과정을 따라 예제를 직접 작성하고 실행하는 개인 Go 학습 프로젝트입니다.
+Go 학습을 위한 개인 프로젝트입니다.
 
 이 프로젝트의 목표는 Go의 기본 문법을 익히고, 예제의 실행 결과를 테스트로 검증하면서 코드의 동작 원리를 이해하는 것입니다.
+
+## 학습 자료
+
+- [Go by Example](https://gobyexample.com/)
+- [Learn Go with Tests 한국어판](https://miryang.gitbook.io/learn-go-with-tests)
 
 ## 기술 스택
 
